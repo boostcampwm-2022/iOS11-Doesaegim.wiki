@@ -1,4 +1,4 @@
-##  되새김
+## ✈️ 되새김
 - [Figma](https://www.figma.com/file/OIIk11mi9Toan70epu7kqk/되새김?node-id=0%3A1) <br> 
 
 <br>
