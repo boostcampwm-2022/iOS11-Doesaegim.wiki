@@ -1,4 +1,9 @@
 
+## 💡 기획 
+- [Figma](https://www.figma.com/file/OIIk11mi9Toan70epu7kqk/되새김?node-id=0%3A1) <br> 
+
+<br>
+
 ## 🤝 그라운드 룰 
 - [개발 환경](https://github.com/boostcampwm-2022/iOS11-iOyes/wiki/개발-환경)<br>
 - [그라운드 룰](https://github.com/boostcampwm-2022/iOS11-iOyes/wiki/그라운드-룰/_edit) <br>
