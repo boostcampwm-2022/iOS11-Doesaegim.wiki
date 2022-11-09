@@ -1,3 +1,11 @@
+## iOYes
+|S003 김민석|S006 김선경|S022 서보경|S023 소재훈|
+|:-:|:-:|:-:|:-:|
+|<img src="" width=200>|<img src="" width=200>|<img src="" width=200>|<img src="" width=200>|
+|[@]()|[@]()|[@]()|[@]()|
+
+<br>
+
 ## ✈️ 되새김
 - [백로그](https://docs.google.com/spreadsheets/d/1q9dG3QNvxcxKDJmt9S9bRneweTa4KyEenTtL3suoFVM/edit?usp=sharing)
 - [Figma](https://www.figma.com/file/OIIk11mi9Toan70epu7kqk/되새김?node-id=0%3A1) <br> 
