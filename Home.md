@@ -1,7 +1,7 @@
 ## iOYes
 |S003 김민석|S006 김선경|S022 서보경|S023 소재훈|
 |:-:|:-:|:-:|:-:|
-|<img src="" width=150>|<img src="" width=150>|<img src="" width=150>|<img src="" width=150>|
+|<img src="" width=100>|<img src="" width=100>|<img src="" width=100>|<img src="" width=100>|
 |[@]()|[@]()|[@]()|[@]()|
 
 <br>
