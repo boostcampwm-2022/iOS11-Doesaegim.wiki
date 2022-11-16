@@ -27,7 +27,7 @@
 |주/요일|월|화|수|목|금|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |1주차|[기획회의](https://github.com/boostcampwm-2022/iOS11-iOyes/wiki/2022-11-7-(월)-회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS11-iOyes/wiki/2022.11.8-(화)-데일리-스크럼)<br>[기획회의](https://github.com/boostcampwm-2022/iOS11-iOyes/wiki/22.11.08(화)-기획회의)|[스크럼](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-09-(수)-데일리-스크럼)|[스크럼](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-10-(목)-데일리-스크럼)<br>[기획회의](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-10-%28목%29-회의록/_edit)|[스크럼](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-11-(금)-데일리-스크럼)<br>[기획 회의](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-11-(금)-회의록)<br>[회고](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-11-(금)-회고록)|
-|2주차|[스프린트](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-14-(%EC%9B%94)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[스크럼]()|[스크럼]()|[스크럼]()|[회고]()|
+|2주차|[스프린트](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-14-(%EC%9B%94)-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[스크럼](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/2022-11-15-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[스크럼]()|[스크럼]()|[회고]()|
 |3주차|[스프린트]()|[스크럼]()|[스크럼]()|[스크럼]()|[회고]()|
 |4주차|[스프린트]()|[스크럼]()|[스크럼]()|[스크럼]()|[회고]()|
 |5주차|[스프린트]()|[스크럼]()|[스크럼]()|[스크럼]()|[회고]()|
