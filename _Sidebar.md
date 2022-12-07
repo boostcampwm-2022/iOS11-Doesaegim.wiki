@@ -17,4 +17,4 @@
 
 <br>
 
-## [📝 회의록](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki#-회의록)
+## [📝 회의록](#-회의록)
