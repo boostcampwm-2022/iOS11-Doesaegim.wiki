@@ -9,6 +9,7 @@
 ## ✈️ 되새김
 - [백로그](https://docs.google.com/spreadsheets/d/1q9dG3QNvxcxKDJmt9S9bRneweTa4KyEenTtL3suoFVM/edit?usp=sharing)
 - [Figma](https://www.figma.com/file/OIIk11mi9Toan70epu7kqk/되새김?node-id=0%3A1) <br> 
+- [다이어그램](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/다이어그램) <br>
 
 <br>
 
