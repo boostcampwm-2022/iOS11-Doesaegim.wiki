@@ -24,6 +24,7 @@
 <br>
 
 ## 💡 기술 공유
+- [iOYes 기술 공유 보러가기](https://www.notion.so/85d663e1955944caa61a1c03d7151f2a?v=c20a4d03235d48139ace4f3ac9891388)
 
 <br>
 
