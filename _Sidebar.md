@@ -13,7 +13,7 @@
 - [템플릿](https://github.com/boostcampwm-2022/iOS11-iOyes/wiki/템플릿) <br>
 - [Git 브랜치 전략, 커밋 컨벤션](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/Git-브랜치-전략,-커밋-컨벤션) <br>
 
-## 💡 기술 공유
-- [iOYes 기술 공유 보러가기](https://www.notion.so/85d663e1955944caa61a1c03d7151f2a?v=c20a4d03235d48139ace4f3ac9891388)
+## 💡 기술적 도전 및 기술 공유 
+- [iOYes의 기술적 도전](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/기술적-도전) <br>
 
 ## 📝 회의록
