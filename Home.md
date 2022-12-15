@@ -23,8 +23,8 @@
 
 <br>
 
-## 💡 기술 공유
-- [iOYes 기술 공유 보러가기](https://www.notion.so/85d663e1955944caa61a1c03d7151f2a?v=c20a4d03235d48139ace4f3ac9891388)
+## 💡 기술적 도전 및 기술 공유 
+- [iOYes의 기술적 도전](https://github.com/boostcampwm-2022/iOS11-Doesaegim/wiki/기술적-도전)
 
 <br>
 
